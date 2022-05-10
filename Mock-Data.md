@@ -10,7 +10,7 @@
         "price" : 500
      },
      {
-        "code" : 0,
+        "code" : 1,
         "name" : "콜라",
         "stock" : 3,
         "price" : 500
